@@ -1,1 +1,1 @@
-&copy; eyTalk 2019, powered by TechGrizzlee.com
+© eyTalk 2019, powered by TechGrizzlee.com
